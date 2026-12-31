@@ -1,0 +1,10 @@
+spack:
+  specs:
+IMPORT env/datajob/datajob-al9-prof-e30-001/roots.yaml
+  view:
+    default:
+      root: .spack-env/view
+      exclude:
+      - zstd build_system=makefile
+  packages:
+IMPORT env/datajob/datajob-al9-prof-e30-001/packages.yaml

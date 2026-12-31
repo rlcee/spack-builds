@@ -1,0 +1,11 @@
+#################################################
+# core-al9-prof-e30-head
+#################################################
+    offline:
+      # Both default to False in the recipe. Without +g4 the Geant4-dependent
+      # packages are absent from prefix/fcl/Offline and simulation jobs fail
+      # in fhicl parsing. +python builds the swig bindings.
+      require:
+      - +g4
+      - +python
+IMPORT env/muse/muse-al9-prof-e30-p113/packages.yaml

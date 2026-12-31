@@ -1,0 +1,23 @@
+#################################################
+# muse-al9-prof-e30-p112
+#################################################
+    artdaq-core:
+      require:
+      - build_type=RelWithDebInfo
+      - '%build_compiler'
+      - cxxstd=20
+      - ~bundle
+    artdaq-core-mu2e:
+      require:
+      - '%build_compiler'
+      - cxxstd=20
+    kinkal:
+      require:
+      - '%build_compiler'
+      - cxxstd=20
+    trace:
+      require:
+      - build_type=Release
+      - +mf~kmod
+      - '%build_compiler'
+IMPORT env/mu/mu-al9-prof-e30-003/packages.yaml

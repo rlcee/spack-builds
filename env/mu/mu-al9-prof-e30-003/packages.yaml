@@ -1,0 +1,417 @@
+#################################################
+# mu-al9-prof-e30-003
+#################################################
+    abseil-cpp:
+      require:
+      - build_type=Release
+      - '%build_compiler'
+      - cxxstd=20
+    art:
+      require:
+      - '@=3.15.00'
+      - build_type=RelWithDebInfo
+      - '%build_compiler'
+      - cxxstd=20
+    art-root-io:
+      require:
+      - build_type=RelWithDebInfo
+      - '%build_compiler'
+      - cxxstd=20
+    binutils:
+      require:
+      - +gas+gold+headers+ld+lto+plugins
+      - '@2.39:2'
+    bazel:
+      require:
+      - '@5.2.0:'
+    boost:
+      require:
+      - +atomic+chrono+date_time+exception+filesystem+graph+iostreams+json+math+multithreaded+program_options+python+serialization+shared+stacktrace+system+test+thread
+    cairo:
+      require:
+      - +X+gobject+png
+    canvas:
+      require:
+      - '@=3.17.00'
+      - build_type=RelWithDebInfo
+      - '%build_compiler'
+      - cxxstd=20
+    canvas-root-io:
+      require:
+      - build_type=RelWithDebInfo
+      - '%build_compiler'
+      - cxxstd=20
+    catch2:
+      require:
+      - build_type=Release
+    cetlib:
+      require:
+      - '@=3.19.00'
+      - build_type=RelWithDebInfo
+      - '%build_compiler'
+      - cxxstd=20
+    cetlib-except:
+      require:
+      - '@=1.10.00'
+      - build_type=RelWithDebInfo
+      - '%build_compiler'
+      - cxxstd=20
+    cetmodules:
+      require:
+      - build_type=Release
+      - '^cmake @3.27: ~ownlibs build_type=Release %system_compiler'
+    clhep:
+      require:
+      - '@=2.4.7.1'
+      - build_type=Release
+      - cxxstd=20
+    critic:
+      require:
+      - '@=2.14.00'
+      - build_type=RelWithDebInfo
+      - '%build_compiler'
+      - cxxstd=20
+    doxygen:
+      require:
+      - build_type=Release
+    fftw-api:
+      require:
+      - fftw
+    fftw:
+      require:
+      - ~mpi+openmp
+    fhicl-cpp:
+      require:
+      - '@=4.19.02'
+      - build_type=RelWithDebInfo
+      - '%build_compiler'
+      - cxxstd=20
+    fmt:
+      require:
+      - spec: '@:8.1.1'
+    ftgl:
+      require:
+      - build_type=Release
+    gallery:
+      require:
+      - build_type=RelWithDebInfo
+      - '%build_compiler'
+      - cxxstd=20
+    geant4:
+      require:
+      - ~qt+threads
+      - build_type=RelWithDebInfo
+      - cxxstd=20
+    git:
+      require:
+      - '@2.45.1:'
+    glew:
+      require:
+      - '@2.2.0:2'
+    gobject-introspection:
+      require:
+      - build_system=autotools
+    grpc:
+      require:
+      - '@=1.35.0'
+    hep-concurrency:
+      require:
+      - '@=1.10.00'
+      - build_type=RelWithDebInfo
+      - '%build_compiler'
+      - cxxstd=20
+    hwloc:
+      require:
+      - '@2.0.1:'
+    ifdh-art:
+      require:
+      - build_type=RelWithDebInfo
+      - '%build_compiler'
+      - cxxstd=20
+    jsoncpp:
+      require:
+      - '@=1.9.5'
+      - build_system=meson
+    larana:
+      require:
+      - '@=09.15.05'
+      - build_type=Release
+      - '%build_compiler'
+      - cxxstd=20
+    larcore:
+      require:
+      - '@=09.11.01'
+      - build_type=Release
+      - '%build_compiler'
+      - cxxstd=20
+    larcorealg:
+      require:
+      - '@=09.13.01'
+      - build_type=Release
+      - '%build_compiler'
+      - cxxstd=20
+    larcoreobj:
+      require:
+      - '@=09.10.01'
+      - build_type=Release
+      - '%build_compiler'
+      - cxxstd=20
+    lardata:
+      require:
+      - '@=09.16.03'
+      - build_type=Release
+      - '%build_compiler'
+      - cxxstd=20
+    lardataalg:
+      require:
+      - '@=09.17.03'
+      - build_type=Release
+      - '%build_compiler'
+      - cxxstd=20
+    lardataobj:
+      require:
+      - '@=09.18.03'
+      - build_type=Release
+      - '%build_compiler'
+      - cxxstd=20
+    lareventdisplay:
+      require:
+      - '@=09.11.05'
+      - build_type=Release
+      - '%build_compiler'
+      - cxxstd=20
+    larevt:
+      require:
+      - '@=09.10.03'
+      - build_type=Release
+      - '%build_compiler'
+      - cxxstd=20
+    larexamples:
+      require:
+      - '@=09.09.05'
+      - build_type=Release
+      - '%build_compiler'
+      - cxxstd=20
+    larg4:
+      require:
+      - '@=09.19.03'
+      - build_type=Release
+      - '%build_compiler'
+      - cxxstd=20
+    larpandora:
+      require:
+      - '@=09.22.05'
+      - build_type=Release
+      - '%build_compiler'
+      - cxxstd=20
+    larpandoracontent:
+      require:
+      - '@=04.08.01'
+      - build_type=Release
+      - '%build_compiler'
+      - cxxstd=20
+    larreco:
+      require:
+      - '@=09.25.00'
+      - build_type=Release
+      - '%build_compiler'
+      - cxxstd=20
+    larrecodnn:
+      require:
+      - '@=09.23.00'
+      - build_type=Release
+      - '%build_compiler'
+      - cxxstd=20
+    larsim:
+      require:
+      - '@=09.43.00'
+      - build_type=Release
+      - '%build_compiler'
+      - cxxstd=20
+    larsimdnn:
+      require:
+      - '@=09.06.05'
+      - build_type=Release
+      - '%build_compiler'
+      - cxxstd=20
+    larsimrad:
+      require:
+      - '@=09.09.05'
+      - build_type=Release
+      - '%build_compiler'
+      - cxxstd=20
+    larsoft:
+      require:
+      - '@=09.90.01'
+      - build_type=Release
+      - '%build_compiler'
+      - cxxstd=20
+    larsoftobj:
+      require:
+      - build_type=Release
+      - '@=09.35.03'
+      - '%build_compiler'
+    larwirecell:
+      require:
+      - '@=09.18.04'
+      - build_type=Release
+      - '%build_compiler'
+      - cxxstd=20
+    libarchive:
+      require:
+      - crypto=openssl
+    libffi:
+      require:
+      - '@:3.3'
+    llvm:
+      require:
+      - generator=ninja
+      - +clang~flang~mlir
+      - one_of:
+        - +zstd
+        when: '@15:'
+      - build_type=Release
+    marley:
+      require:
+      - '@=1.2.1'
+    mesa:
+      require:
+      - ~llvm
+    meson:
+      require:
+      - '@1.0.0:'
+    messagefacility:
+      require:
+      - '@=2.11.00'
+      - build_type=RelWithDebInfo
+      - '%build_compiler'
+      - cxxstd=20
+    nlohmann-json:
+      require:
+      - '@3.11.2:'
+    # No '%build_compiler' here: with it, solves that build both offline and
+    # production reject the installed nucondb and rebuild it and ifdh-art.
+    nucondb:
+      require:
+      - '@=2.6.3'
+      - cxxstd=20
+    nug4:
+      require:
+      - '@=1.16.06'
+      - build_type=Release
+      - '%build_compiler'
+      - cxxstd=20
+    nugen:
+      require:
+      - '@=1.20.07'
+      - build_type=Release
+      - '%build_compiler'
+      - cxxstd=20
+    nurandom:
+      require:
+      - '@=1.11.05'
+      - build_type=Release
+      - '%build_compiler'
+      - cxxstd=20
+    nusimdata:
+      require:
+      - '@=1.28.06'
+      - build_type=Release
+      - '%build_compiler'
+      - cxxstd=20
+    nutools:
+      require:
+      - '@=3.16.06'
+      - build_type=Release
+      - '%build_compiler'
+      - cxxstd=20
+    openblas:
+      require:
+      - threads=openmp
+    openssl:
+      buildable: false
+    patchelf:
+      require:
+      - '@0.16.1:'
+    perl:
+      require:
+      - +open+opcode
+    pkgconfig:
+      require:
+      - pkg-config
+    postgresql:
+      require:
+      - +client_only+gssapi+perl+threadsafe+xml
+    protobuf:
+      require:
+      - '@=21.12'
+      - build_type=Release
+    py-urllib3:
+      require:
+      - spec: '@:1'
+        when: os=scientific7
+    py-sympy:
+      require:
+      - spec: '@1:'
+    py-torch:
+      require:
+      - '@=2.1.1'
+      - ~cuda
+    py-tensorflow:
+      require:
+      - '@=2.15.0'
+      - ~cuda
+    python:
+      require:
+      - '@3.12.13'
+    qmake:
+      require:
+      - builtin.qt
+    qt:
+      require:
+      - +gui
+      - '@5.15.9:'
+    range-v3:
+      require:
+      - ~doc
+    root:
+      require:
+      - ~davix+emacs+examples+fftw+gdml+geom+gminimal+gsl+http+math+minuit+mlp+opengl+python+roofit+root7+rpath+spectrum+sqlite+ssl+tbb+tmva+tmva-cpu+tmva-pymva+tmva-sofie+unuran+vdt+webgui+x+xml+xrootd
+      - build_type=RelWithDebInfo
+      - '%build_compiler'
+      - cxxstd=20
+    scitokens-cpp:
+      require:
+      - build_type=Release
+    spdlog:
+      require:
+      - '@=1.9.2'
+      - build_type=Release
+    tbb:
+      require:
+      - builtin.intel-tbb
+    triton:
+      require:
+      - '@23.09'
+      - generator=make
+      - '%build_compiler'
+    veccore:
+      require:
+      - '@0.8.1:'
+      - build_type=Release
+    vecgeom:
+      require:
+      - '@1.2.2:'
+      - build_type=Release
+      - ~gdml~geant4
+    xerces-c:
+      require:
+      - transcoder=icu
+    xrootd:
+      require:
+      - +client_only~davix+krb5~readline+python+scitokens-cpp
+      - build_type=Release
+    zstd:
+      require:
+      - build_system=cmake
+      - build_type=Release

@@ -1,0 +1,5 @@
+# core-al9-prof-e30-head
+  - offline@main
+  - production@main
+  - mu2e-trig-config@main
+IMPORT env/muse/muse-al9-prof-e30-p113/roots.yaml

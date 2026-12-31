@@ -1,0 +1,12 @@
+# simjob-al9-prof-e30-001
+  # data-handling tools
+  - metacat@4.1.3
+  - sam-web-client@3.6
+  - declad@2.3.7
+  - mdh@1.12.1
+  - ifdhc@2.8.1
+  - ifdhc-config@2.8.1
+  - py-rucio-clients@38.5.1
+  - gfal2-util@1.9.0
+  - data-dispatcher@2.0.3
+IMPORT env/core/core-al9-prof-e30-001/roots.yaml

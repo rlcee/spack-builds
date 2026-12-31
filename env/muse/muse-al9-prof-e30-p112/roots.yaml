@@ -1,0 +1,8 @@
+# muse-al9-prof-e30-p112
+  - artdaq-core@v5_01_00
+  - artdaq-core-mu2e@v9_09_00
+  - trace@v3_23_00
+  - kinkal@3.10.0
+  - xgboost@2.1.1
+  - mu2e-ort@1.25.1
+IMPORT env/mu/mu-al9-prof-e30-003/roots.yaml

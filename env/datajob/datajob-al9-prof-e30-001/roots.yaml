@@ -1,0 +1,6 @@
+# datajob-al9-prof-e30-001
+  - passn@0.9.0
+  - dqm@2.4.3
+  - event-ntuple@6.19.0
+  - art-analysis@00_04_00
+IMPORT env/simjob/simjob-al9-prof-e30-001/roots.yaml
