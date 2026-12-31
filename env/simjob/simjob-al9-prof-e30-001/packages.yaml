@@ -1,0 +1,15 @@
+#################################################
+# simjob-al9-prof-e30-001
+#################################################
+    gfal2:
+      # The recipe turns every plugin off by default, and with none built the
+      # library fails as soon as it is used. py-rucio-clients puts its python
+      # module in the view, where the system gfal commands also find it.
+      require:
+      - +file+http+xrootd
+    mdh:
+      # Excludes an mdh built against the scd_recipes rucio-clients, which would
+      # put a second rucio client in the env.
+      require:
+      - ^py-rucio-clients
+IMPORT env/core/core-al9-prof-e30-001/packages.yaml

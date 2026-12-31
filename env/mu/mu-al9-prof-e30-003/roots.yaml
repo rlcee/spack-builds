@@ -1,0 +1,18 @@
+# mu-al9-prof-e30-003
+  - art-root-io@1.14.00
+  - gallery@1.23.00
+  - canvas-root-io@1.14.00
+  - geant4@11.3.2
+  - cetmodules@3.27.04
+  - cmake@3.31.8
+  - cry@1.7
+  - gdb@16.3
+  - ifdh-art@2.18.00
+  - scons@4.5.2
+  - swig@4.4.1
+  - valgrind@3.26.0
+  - root@6.38.00
+  - llvm@22.1.1
+  - py-black@25.1.0
+  - gcc@13.4.0
+  - postgresql@16.4
